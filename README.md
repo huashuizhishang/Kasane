@@ -2,7 +2,7 @@
 
 用鼠标框选游戏对白或网页正文，幕译会持续识别日语和英语，在每一行原文的位置显示简体中文。鼠标可以直接点击译文下的按钮，也可以照常滚动网页。
 
-**[下载幕译 1.5.1 · Windows x64 便携版（约 246 MB）](https://github.com/huashuizhishang/Kasane/releases/download/v1.5.1/Kasane-1.5.1-win-x64.zip)**　｜　[查看所有版本](https://github.com/huashuizhishang/Kasane/releases)
+**[下载幕译 1.5.1 · Windows x64 便携版（约 250 MiB）](https://github.com/huashuizhishang/Kasane/releases/download/v1.5.1/Kasane-1.5.1-win-x64.zip)**　｜　[查看所有版本](https://github.com/huashuizhishang/Kasane/releases)
 
 适用于 Windows 10 版本 2004 及以上和 Windows 11 的 64 位 x64 电脑。压缩包已包含离线识别和翻译模型。默认在本机运行，无需注册或填写密钥。
 
